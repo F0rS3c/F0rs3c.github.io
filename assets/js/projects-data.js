@@ -556,7 +556,7 @@ const projectsData = {
     },
     'savepoint': {
         title: 'Savepoint – Safe Native Git Client for Windows',
-        description: 'Savepoint is a visual, safe native Windows Git client built with Go and Wails. Every risky Git action gets a savepoint first, every action shows the exact git command it runs, and Review mode lets you keep or revert AI-assisted changes hunk by hunk.',
+        description: 'Savepoint is a visual, safe native Windows Git client built with Go and Wails. Every risky Git action gets a savepoint first, every action shows the exact git command it runs, and Review mode lets you keep or revert changes from any editor or tool hunk by hunk.',
         image: 'assets/imgs/projects/projects-1/savepoint.svg',
         content: `<h1><strong>Savepoint – Safe Native Git Client for Windows</strong></h1>
             <p>&nbsp;</p>
@@ -566,7 +566,7 @@ const projectsData = {
             <h2><strong>Key Features</strong></h2>
             <ul>
                 <li>Automatic pre-action savepoints with one-click restore and a full undo timeline</li>
-                <li>AI-change Review mode: compare the working tree against a pinned savepoint baseline and Keep or Revert changes hunk by hunk</li>
+                <li>Change Review mode: compare the working tree against a pinned savepoint baseline and Keep or Revert changes hunk by hunk</li>
                 <li>Identity &amp; secret guard: warns before publishing a real email and blocks staged tokens, keys, and .env files before commit</li>
                 <li>Built-in blame and per-file history with rename following, plus a commit graph across branches and remotes</li>
                 <li>File-level and hunk-level staging, branch management with safe dirty switching, and a built-in conflict resolver</li>
