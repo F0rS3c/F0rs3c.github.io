@@ -553,6 +553,144 @@ const projectsData = {
                 <li>Delivered a scalable structure that can integrate listings from international markets (UAE, Europe…).</li>
                 <li>Strengthened your full-stack expertise in modern JavaScript ecosystems.</li>
             </ul>`
+    },
+    'bountybox': {
+        title: 'BountyBox – Self-Hosted Bug Bounty Toolbox',
+        description: 'BountyBox is a downloadable, self-hosted bug bounty toolbox in one web UI. Every tool is reimplemented from scratch in Node.js — zero external binaries, no Go or Python toolchain, just npm install && npm start.',
+        image: 'assets/imgs/projects/projects-1/bountybox.svg',
+        content: `<h1><strong>BountyBox – Self-Hosted Bug Bounty Toolbox</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>BountyBox</strong> is a complete bug bounty toolbox that runs locally in the browser. Most bounty setups are collections of wrappers around external binaries. BountyBox takes the opposite route: every tool is reimplemented from scratch in plain Node.js inside this repo, so the whole toolbox installs with one command and runs on modest Windows machines.</p>
+            <p>Published as open source on GitHub: <a href="https://github.com/F0rS3c/BountyBox" target="_blank" rel="noopener">F0rS3c/BountyBox</a>.</p>
+            <hr>
+            <h1><strong>Key Features</strong></h1>
+            <ul>
+                <li>30 tools across Recon, Content Discovery, Vulnerability Checks, Helpers, Methodology and Workspace</li>
+                <li>4 SQLi/XSS injection templates proven on live vulnerable test targets</li>
+                <li>SSRF protection and per-IP rate limiting on tool endpoints</li>
+                <li>Permission checkbox: only test targets you own or are authorised to test</li>
+                <li>Trilingual UI: English, French and Arabic with RTL support</li>
+                <li>Run history, exports and findings kept locally</li>
+            </ul>
+            <hr>
+            <h1><strong>Technologies Used</strong></h1>
+            <ul>
+                <li>Node.js + Express server-side tool endpoints</li>
+                <li>Static HTML/CSS/JS frontend served by the same server</li>
+                <li>No cloned third-party tools and no external scanner binaries</li>
+            </ul>
+            <hr>
+            <h1><strong>Impact</strong></h1>
+            <ul>
+                <li>One downloadable toolbox for solo hunters and students who cannot set up a full Kali toolchain</li>
+                <li>Runs entirely on the user machine: no uploads, no accounts, no external services</li>
+            </ul>`
+    },
+    'proxybox': {
+        title: 'ProxyBox – Intercepting Proxy in the Browser',
+        description: 'ProxyBox is my own intercepting web security proxy: capture, inspect, edit, replay and fuzz live browser traffic from a web UI, with scanner templates wired in. Built from scratch in Node.js.',
+        image: 'assets/imgs/projects/projects-1/proxybox.svg',
+        content: `<h1><strong>ProxyBox – Intercepting Proxy in the Browser</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>ProxyBox</strong> rebuilds the intercepting-proxy workflow — proxy, repeater, intruder and scanner templates — as a self-hosted Node.js app with a browser UI. It generates a local CA for HTTPS interception, decrypts and logs only hosts on an explicit scope allowlist (empty by default), and exports findings as HAR, JSON and Markdown.</p>
+            <p>Published as open source on GitHub: <a href="https://github.com/F0rS3c/ProxyBox-" target="_blank" rel="noopener">F0rS3c/ProxyBox-</a>.</p>
+            <hr>
+            <h1><strong>Key Features</strong></h1>
+            <ul>
+                <li>Live traffic capture with request/response inspection and editing</li>
+                <li>Repeater and intruder-style replay/fuzzing of captured requests</li>
+                <li>Scope allowlist: only scoped hosts are decrypted and logged</li>
+                <li>WebSocket message inspection</li>
+                <li>Exports: HAR, findings JSON and Markdown reports</li>
+                <li>Scanner templates wired into captured traffic</li>
+                <li>Responsive layout verified down to 390px mobile width</li>
+            </ul>
+            <hr>
+            <h1><strong>Technologies Used</strong></h1>
+            <ul>
+                <li>Node.js proxy core, local CA generation and WebSocket handling</li>
+                <li>Browser UI with local-only data storage</li>
+                <li>Certificates and traffic never leave the machine</li>
+            </ul>`
+    },
+    'netpulse': {
+        title: 'NetPulse – Network Watcher, Firewall & PC Optimizer',
+        description: 'NetPulse is a lightweight native Windows tool in Rust: real-time per-app network watcher and firewall, speed test, process manager and PC optimizer in a single executable.',
+        image: 'assets/imgs/projects/projects-1/netpulse.svg',
+        content: `<h1><strong>NetPulse – Network Watcher, Firewall &amp; PC Optimizer</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>NetPulse</strong> watches which apps on a Windows PC are talking to the network, where, and how much — then lets you act on it. It is a native Rust desktop app with live per-app traffic, domain visibility, per-app firewall controls, a built-in speed test, memory optimization and process management.</p>
+            <p>Published as open source on GitHub with a v1.0.0 release: <a href="https://github.com/F0rS3c/NetPulse" target="_blank" rel="noopener">F0rS3c/NetPulse</a>.</p>
+            <hr>
+            <h1><strong>Key Features</strong></h1>
+            <ul>
+                <li>Real-time per-app traffic with real domains and country visibility</li>
+                <li>Per-app firewall controls built into the native UI</li>
+                <li>Built-in speed test and PC Boost workflows</li>
+                <li>CPU/GPU process manager and memory cleanup tools</li>
+                <li>Single Rust executable with no account and no telemetry</li>
+            </ul>
+            <hr>
+            <h1><strong>Technologies Used</strong></h1>
+            <ul>
+                <li>Rust with egui native Windows UI</li>
+                <li>Windows APIs for traffic, process and firewall integration</li>
+                <li>Local data only; no cloud dependency for core monitoring</li>
+            </ul>`
+    },
+    'respawn': {
+        title: 'Respawn – Fresh-PC Setup App (in development)',
+        description: 'Respawn is an all-in-one Windows app for the day you format your PC: official driver and app installs, debloat controls, gaming/privacy tweaks, Dry Run previews and restore-point safety. Currently in active development.',
+        image: 'assets/imgs/projects/projects-1/respawn.svg',
+        content: `<h1><strong>Respawn – Fresh-PC Setup App (in development)</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>Respawn</strong> turns a fresh Windows install into a ready gaming PC. It installs drivers and everyday apps from official downloads, applies reversible gaming and privacy tweaks, debloats preinstalled apps, creates restore points, previews changes with Dry Run, and keeps a setup checklist that survives reboots.</p>
+            <p>Status: in active development. Core setup, backup/offline and selection flows have been VM-tested; UI polish and the driver/Max FPS/network phase are in progress before a public v1.0.0 release.</p>
+            <hr>
+            <h1><strong>Key Features</strong></h1>
+            <ul>
+                <li>Official driver and app installs run silently, with honest per-item status</li>
+                <li>Debloat and tweak presets with restore-point safety</li>
+                <li>Dry Run preview before changes are applied</li>
+                <li>Driver export and offline bundle preparation</li>
+                <li>Select-missing-apps flow for fast fresh-PC rebuilds</li>
+                <li>Planned Max FPS setup: GPU panel settings and CMD network tuning per detected hardware</li>
+            </ul>
+            <hr>
+            <h1><strong>Technologies Used</strong></h1>
+            <ul>
+                <li>Rust backend with Tauri/webview frontend</li>
+                <li>Direct official installers, no package-manager dependency</li>
+                <li>VM-based verification before release rounds</li>
+            </ul>`
+    },
+    'memscope': {
+        title: 'MemScope – Memory Forensics in the Browser (in development)',
+        description: 'MemScope is a browser-based memory-forensics tool that parses Windows memory dumps locally with Rust/WebAssembly, inspecting processes, sockets and indicators without uploading sensitive dump files.',
+        image: 'assets/imgs/projects/projects-1/memscope.svg',
+        content: `<h1><strong>MemScope – Memory Forensics in the Browser (in development)</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>MemScope</strong> brings memory forensics into the browser. A Rust/WebAssembly parser reads Windows memory dumps locally and surfaces processes, sockets and indicators without sending sensitive dump files to a server.</p>
+            <p>Status: in development. The first phase was verified on a synthetic Windows dump, including hidden-process and socket detection.</p>
+            <hr>
+            <h1><strong>Key Features</strong></h1>
+            <ul>
+                <li>Local in-browser parsing with Rust/WebAssembly</li>
+                <li>Process and socket inspection from memory dumps</li>
+                <li>Indicator surfacing for suspicious artefacts</li>
+                <li>No dump upload required for analysis</li>
+            </ul>
+            <hr>
+            <h1><strong>Technologies Used</strong></h1>
+            <ul>
+                <li>Rust compiled to WebAssembly</li>
+                <li>JavaScript browser UI and worker-based parsing</li>
+                <li>Local-first forensic workflow</li>
+            </ul>`
     }
 };
-
