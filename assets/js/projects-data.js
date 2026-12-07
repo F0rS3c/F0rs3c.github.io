@@ -554,6 +554,33 @@ const projectsData = {
                 <li>Strengthened your full-stack expertise in modern JavaScript ecosystems.</li>
             </ul>`
     },
+    'savepoint': {
+        title: 'Savepoint – Safe Native Git Client for Windows',
+        description: 'Savepoint is a visual, safe native Windows Git client built with Go and Wails. Every risky Git action gets a savepoint first, every action shows the exact git command it runs, and Review mode lets you keep or revert AI-assisted changes hunk by hunk.',
+        image: 'assets/imgs/projects/projects-1/savepoint.svg',
+        content: `<h1><strong>Savepoint – Safe Native Git Client for Windows</strong></h1>
+            <p>&nbsp;</p>
+            <h2><strong>Project Description</strong></h2>
+            <p><strong>Savepoint</strong> is a native Windows Git client built from scratch with Go and Wails v2, designed around one idea: every risky Git action gets a savepoint first. Before any destructive operation — reset, amend, branch delete, dirty branch switch, discard, review revert — Savepoint takes an automatic snapshot you can restore in one click, and the undo timeline shows the exact <code>git</code> command behind every action.</p>
+            <p>Published as open source on GitHub with a downloadable Windows release: <a href="https://github.com/F0rS3c/Savepoint" target="_blank" rel="noopener">F0rS3c/Savepoint</a>.</p>
+            <h2><strong>Key Features</strong></h2>
+            <ul>
+                <li>Automatic pre-action savepoints with one-click restore and a full undo timeline</li>
+                <li>AI-change Review mode: compare the working tree against a pinned savepoint baseline and Keep or Revert changes hunk by hunk</li>
+                <li>Identity &amp; secret guard: warns before publishing a real email and blocks staged tokens, keys, and .env files before commit</li>
+                <li>Built-in blame and per-file history with rename following, plus a commit graph across branches and remotes</li>
+                <li>File-level and hunk-level staging, branch management with safe dirty switching, and a built-in conflict resolver</li>
+                <li>GitHub connect via OAuth device flow with Publish, Push, Pull, and Fetch — tokens stay in Windows Credential Manager</li>
+                <li>Plain-language command previews: the exact git command is shown before and after every action</li>
+            </ul>
+            <h2><strong>Technologies Used</strong></h2>
+            <ul>
+                <li>Go backend driving the system Git CLI via os/exec with porcelain parsing</li>
+                <li>Wails v2 native window (WebView2) with a vanilla HTML/CSS/JS frontend</li>
+                <li>GitHub REST API + OAuth device flow, Windows Credential Manager for token storage</li>
+            </ul>
+            <p>Savepoint v1.0.0 is available as a free Windows download from the GitHub releases page. It requires Git installed and works fully offline for local repositories.</p>`
+    },
     'bountybox': {
         title: 'BountyBox – Self-Hosted Bug Bounty Toolbox',
         description: 'BountyBox is a downloadable, self-hosted bug bounty toolbox in one web UI. Every tool is reimplemented from scratch in Node.js — zero external binaries, no Go or Python toolchain, just npm install && npm start.',
